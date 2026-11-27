@@ -23,10 +23,7 @@ export function Hero() {
       </div>
 
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center text-center">
-        <div
-          className="animate-fade-up"
-          style={{ animationDelay: "80ms" }}
-        >
+        <div className="animate-fade-up" style={{ animationDelay: "80ms" }}>
           <div className="relative mx-auto mb-8 h-52 w-52 sm:h-64 sm:w-64 lg:h-72 lg:w-72">
             <div
               aria-hidden="true"

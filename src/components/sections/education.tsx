@@ -1,5 +1,5 @@
-import { Section } from "@/components/ui/section";
 import { GraduationCapIcon } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { education } from "@/data/portfolio";
 
 export function Education() {

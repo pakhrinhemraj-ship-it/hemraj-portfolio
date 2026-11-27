@@ -1,5 +1,5 @@
-import { Section } from "@/components/ui/section";
 import { BriefcaseIcon } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { experience } from "@/data/portfolio";
 
 export function Experience() {

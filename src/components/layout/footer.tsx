@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { navItems, siteConfig } from "@/data/portfolio";
 import { ArrowUpIcon } from "@/components/ui/icons";
+import { navItems, siteConfig } from "@/data/portfolio";
 
 export function Footer() {
   const year = new Date().getFullYear();

@@ -1,5 +1,5 @@
-import { Section } from "@/components/ui/section";
 import { ArrowUpRightIcon } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { projects } from "@/data/portfolio";
 
 export function Projects() {

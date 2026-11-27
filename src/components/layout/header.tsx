@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { CloseIcon, MenuIcon } from "@/components/ui/icons";
 import { navItems } from "@/data/portfolio";
 import { cn } from "@/lib/utils";
-import { CloseIcon, MenuIcon } from "@/components/ui/icons";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -40,7 +40,9 @@ export function Header() {
       },
     );
 
-    sections.forEach((section) => observer.observe(section));
+    sections.forEach((section) => {
+      observer.observe(section);
+    });
     return () => observer.disconnect();
   }, []);
 

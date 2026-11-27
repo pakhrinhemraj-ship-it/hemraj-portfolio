@@ -1,5 +1,5 @@
-import { Section } from "@/components/ui/section";
 import { CodeIcon, DatabaseIcon, WrenchIcon } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { aboutParagraphs, highlights } from "@/data/portfolio";
 
 const highlightIcons = {

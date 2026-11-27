@@ -1,10 +1,10 @@
-import { Section } from "@/components/ui/section";
 import {
   BotIcon,
   CodeIcon,
   DatabaseIcon,
   WrenchIcon,
 } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { skillGroups } from "@/data/portfolio";
 
 const skillIcons = {

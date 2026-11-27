@@ -26,10 +26,7 @@ export function Section({
     <section
       id={id}
       aria-labelledby={headingId}
-      className={cn(
-        tone === "muted" ? "bg-surface" : "bg-white",
-        className,
-      )}
+      className={cn(tone === "muted" ? "bg-surface" : "bg-white", className)}
     >
       <div className="mx-auto w-full max-w-6xl px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
         <div className="mx-auto max-w-2xl text-center">

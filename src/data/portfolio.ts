@@ -38,12 +38,12 @@ export const aboutParagraphs: readonly string[] = [
 ];
 
 export const highlights: readonly Highlight[] = [
-{
-  title: "Responsive Frontend Development",
-  description:
-    "Building responsive, accessible, and user-friendly interfaces using HTML5, CSS3, JavaScript, React.js, and modern frontend technologies.",
-  icon: "code",
-},
+  {
+    title: "Responsive Frontend Development",
+    description:
+      "Building responsive, accessible, and user-friendly interfaces using HTML5, CSS3, JavaScript, React.js, and modern frontend technologies.",
+    icon: "code",
+  },
   {
     title: "Strong fundamentals",
     description:
@@ -103,21 +103,21 @@ export const education: readonly EducationItem[] = [
 ];
 
 export const skillGroups: readonly SkillGroup[] = [
-{
-  title: "Frontend",
-  description:
-    "Building responsive, accessible, and user-friendly web interfaces using modern frontend technologies.",
-  icon: "code",
-  skills: [
-    "HTML5",
-    "CSS3",
-    "JavaScript",
-    "React.js",
-    "Next.js",
-    "TypeScript",
-    "Tailwind CSS",
-  ],
-},
+  {
+    title: "Frontend",
+    description:
+      "Building responsive, accessible, and user-friendly web interfaces using modern frontend technologies.",
+    icon: "code",
+    skills: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
+  },
   {
     title: "Programming & Data",
     description:
@@ -130,15 +130,15 @@ export const skillGroups: readonly SkillGroup[] = [
     description:
       "Hands-on maintenance, setup, and troubleshooting for computer systems.",
     icon: "wrench",
-    skills: ["Computer Hardware Repair", "System Setup",],
+    skills: ["Computer Hardware Repair", "System Setup"],
   },
   {
-  title: "AI Tools",
-  description:
-    "Using AI-powered development tools to assist with coding, debugging, and improving development workflows.",
-  icon: "bot",
-  skills: ["OpenCode CLI"],
-},
+    title: "AI Tools",
+    description:
+      "Using AI-powered development tools to assist with coding, debugging, and improving development workflows.",
+    icon: "bot",
+    skills: ["OpenCode CLI"],
+  },
 ];
 
 export const projects: readonly Project[] = [

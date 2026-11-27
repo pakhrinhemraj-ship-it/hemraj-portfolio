@@ -1,5 +1,5 @@
-import { Section } from "@/components/ui/section";
 import { FacebookIcon, MailIcon, PhoneIcon } from "@/components/ui/icons";
+import { Section } from "@/components/ui/section";
 import { contactMethods, siteConfig } from "@/data/portfolio";
 
 const contactIcons = {
