@@ -1,7 +1,9 @@
+
 {
   "name": "hemraj-portfolio",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@10.33.0",
   "description": "Portfolio of Hemraj Pakhrin built with Next.js, TypeScript, and Tailwind CSS.",
   "engines": {
     "node": ">=20.9.0"
@@ -10,7 +12,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint .",
     "lint:biome": "biome lint .",
     "check": "biome check .",
     "check:fix": "biome check --write .",
